@@ -1,0 +1,13 @@
+{
+  "name": "pulpo-estudio-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/browser.test.mjs",
+    "audit": "node tests/lighthouse.mjs"
+  },
+  "devDependencies": {
+    "lighthouse": "13.7.0",
+    "playwright-core": "1.65.2"
+  }
+}

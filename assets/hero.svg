@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="610" viewBox="0 0 640 610">
+<defs>
+<pattern id="paper" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".7" fill="#262513" opacity=".25"/></pattern>
+<pattern id="ink" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".46" fill="#dbff3f" opacity=".35"/></pattern>
+<linearGradient id="cloth" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#3f3c37"/><stop offset=".55" stop-color="#22211f"/><stop offset="1" stop-color="#151512"/></linearGradient>
+<path id="tee" d="m238 90 40-12q43 21 85 0l43 13 157 95-66 111-69-32 10 276q-124 19-237 0l10-276-69 32-65-111Z"/>
+<path id="oct" d="M320 210c40 0 66 29 66 67v18c0 27 15 38 38 32l-1 23c-23 10-51-1-64-27 2 37 26 58 55 53l-6 24c-37 4-71-18-80-54-1 37 17 60 36 65l-13 19c-15-3-24-13-31-26-8 13-17 23-32 26l-13-19c19-5 37-28 36-65-9 36-43 58-80 54l-6-24c29 5 53-16 55-53-13 26-41 37-64 27l-1-23c23 6 38-5 38-32v-18c0-38 27-67 67-67Z"/>
+</defs>
+<rect width="640" height="610" fill="#dbff3f"/><rect width="640" height="610" fill="url(#paper)"/>
+<g fill="none" stroke="#1c1b19" opacity=".36"><circle cx="320" cy="304" r="244"/><circle cx="320" cy="304" r="215"/><path d="M26 304h588M320 31v548M99 83l442 442M541 83 99 525"/></g>
+<g fill="#1c1b19" font-family="monospace" font-weight="bold" font-size="13" letter-spacing="2"><text x="27" y="40">P.E. / MUESTRA 001</text><text x="613" y="574" text-anchor="end">XALAPA · VER.</text></g>
+<g fill="none" stroke="#1c1b19" stroke-width="2"><path d="M26 65h22M37 54v22M593 42h22m-11-11v22M26 560h22m-11-11v22"/></g>
+<g transform="rotate(-8 320 305)">
+<use href="#tee" transform="translate(11 17)" opacity=".27"/><use href="#tee" fill="url(#cloth)" stroke="#171714" stroke-width="2"/>
+<path d="M278 78q42 21 85 0-9 57-43 57t-42-57Z" fill="#131311"/>
+<path d="M244 96q-5 82-32 169m194-174q4 86 22 174M90 187l62 104m400-104-65 103M202 532q110 15 235 0M282 88q9 42 38 42t39-42" fill="none" stroke="#858078" opacity=".45"/>
+<g transform="translate(48 43) scale(.85)"><use href="#oct" fill="#e3fd67"/><use href="#oct" fill="url(#ink)"/><path d="M294 279v10m52-10v10" stroke="#24231c" stroke-width="10" stroke-linecap="round"/></g>
+<text x="320" y="433" fill="#e3fd67" text-anchor="middle" font-size="28" font-family="sans-serif" font-weight="900" letter-spacing="5">PULPO</text>
+<text x="320" y="453" fill="#e3fd67" text-anchor="middle" font-size="9" font-family="monospace" letter-spacing="3">ESTUDIO SERIGRAFÍA</text></g>
+<g transform="translate(523 83) rotate(10)"><circle r="43" fill="#efeae1" stroke="#1c1b19" stroke-width="2"/><circle r="36" fill="none" stroke="#1c1b19" stroke-dasharray="2 3"/><path d="M-13 0h26M0-13v26m-9-9 18 18m0-18L-9 9" stroke="#1c1b19" stroke-width="3"/></g>
+</svg>
